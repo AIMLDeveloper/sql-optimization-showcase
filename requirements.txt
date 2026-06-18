@@ -1,0 +1,6 @@
+# This project uses only the Python standard library (sqlite3) — no installs
+# required to build the database, run the optimization demo, or run the tests.
+#
+# Optional, only if you want to run the tests through pytest rather than the
+# built-in __main__ runner:
+pytest>=7.0
